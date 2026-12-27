@@ -62,3 +62,4 @@ Adopt sets from day one. Make a set per client before you activate anything, and
 Fontsonic Manager Pro is a product of Fontsonic. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by Fontsonic or Microsoft.
 
 <!-- m:3312fe2af9 -->
+
